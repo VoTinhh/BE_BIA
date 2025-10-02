@@ -25,7 +25,7 @@ Route::middleware('auth:sanctum')->group(function () {
         Route::post('/', [TableController::class, 'taoBan']);
         Route::post('/tim-ban', [TableController::class, 'timKiem']);
         Route::delete('{id}', [TableController::class, 'xoaBan']);
-        Route::put('/', [TableController::class, 'capNhat']);     
+        Route::put('/', [TableController::class, 'capNhat']);
         Route::put('/doi-trang-thai', [TableController::class, 'doiTrangThai']);
     });
     Route::prefix('/phong')->group(function () {
